@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sala_101",
+    "nome": "Sala 101",
+    "predio_id": "bloco_a",
+    "andar": "Térreo",
+    "descricao": "Sala de reuniões da diretoria",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "sala_102",
+    "nome": "Sala 102",
+    "predio_id": "bloco_a",
+    "andar": "Térreo",
+    "descricao": "Secretaria acadêmica",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "sala_201",
+    "nome": "Sala 201",
+    "predio_id": "bloco_a",
+    "andar": "1º Andar",
+    "descricao": "Sala de professores",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "lab_comp_1",
+    "nome": "Laboratório de Computação 1",
+    "predio_id": "bloco_b",
+    "andar": "Térreo",
+    "descricao": "Laboratório de sistemas operacionais",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "lab_comp_2",
+    "nome": "Laboratório de Computação 2",
+    "predio_id": "bloco_b",
+    "andar": "Térreo",
+    "descricao": "Laboratório de redes de computadores",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "sala_203",
+    "nome": "Sala 203",
+    "predio_id": "bloco_b",
+    "andar": "2º Andar",
+    "descricao": "Sala de aula de engenharia elétrica",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "sala_est_1",
+    "nome": "Sala de Estudos 1",
+    "predio_id": "bloco_c",
+    "andar": "Térreo",
+    "descricao": "Área de estudos em grupo",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "acervo",
+    "nome": "Acervo Principal",
+    "predio_id": "bloco_c",
+    "andar": "1º Andar",
+    "descricao": "Acervo central de livros e periódicos",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "sala_mat",
+    "nome": "Sala de Matemática",
+    "predio_id": "bloco_d",
+    "andar": "Térreo",
+    "descricao": "Laboratório de cálculo e álgebra",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "lab_fisica",
+    "nome": "Laboratório de Física",
+    "predio_id": "bloco_d",
+    "andar": "1º Andar",
+    "descricao": "Laboratório experimental de física",
+    "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  }
+]
